@@ -1,0 +1,49 @@
+-- this is a food delivery database it consists of 5 tables :
+	-- 1. customers table:
+		-- one row represent  one customer in the system
+		-- there are 3 columns : customer_id,city,signup_date
+        -- customer_id: represent  the id of the customer
+        -- city: represent  the city the customer belong to 
+        -- signup_date: represent  the date the customer signup in the system
+		-- primary key: customer_id
+	-- 2. restaurants table:
+		--  one row represent one restaurant in the system
+        -- there are 4 columns: restaurant_id,cuisine,city,rating
+        -- restaurant_id: represetnt the id of the restaurant
+        -- cuisine: represent the cuisine the restaurant offer
+        -- city: represent the location of the restaurant
+        -- rating: represent the rating of restaurant
+        -- primary key:restaurant_id
+	-- 3. menu_items table:
+		-- one row represent one item the restaurant offer
+        -- there are 3 columns:item_id,restaurant_id,price
+        -- item_id: represent the id of dish the restaurant offer
+        -- restaurant_id:represent the id of restaurant that offer  the item(dish)
+        -- price: represent the price of single item(dish)
+        -- primary key : item_id
+	-- 4. order table:
+		-- one row represent one order happened in the system 
+		-- there are 6 columns: order_id,customer_id,restaurant_id,order_time,delivery_time,status
+        -- order_id: represent the id of the order 
+        -- customer_id: represent the id of the customer who order
+        -- restaurant_id: represent the id of the restaurant they order from
+        -- order_time: represent the date and time the order ordered
+        -- delivery_time: represent the date and time the order should be delivered(expected)
+        -- status: represent the status of the order
+        -- primary key: order_id
+	-- 5. order_items table:
+		-- one row represent the details of the orders
+        -- there are 4 columns:order_id,item_id,quantity,price
+        -- order_id:represent the id of the order
+        -- item_id: represent the id of the item ordered( dish)
+        -- quantity: represent the number of item they ordered
+        -- price: represent the price of one item
+        -- primary key : order_id,item_id
+ -- Relationships:
+	-- customers table connect to orders table via customer_id column (one to many relationship)
+    -- restaurants table connect to orders table via restaurant_id column (one to many relationship)
+	-- restaurants table connect to menu_items table via restaurant_id column (one to many relationship)
+	-- orders table connect to order_item via order_id column (one to many relationship)
+    -- order_items table connect to menu_items table via item_id column (one to many relationship)
+    -- Note: orders and menu_items have a many-to-many relationship overall
+	-- (one order can contain many items, one item can appear in many orders)
