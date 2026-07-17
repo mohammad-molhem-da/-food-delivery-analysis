@@ -14,7 +14,7 @@ This project tests multiple potential drivers of cancellation to identify which 
 ##  Database Structure
 The database contains 5 tables: `customers`, `restaurants`, `orders`, `menu_items`, and `order_items`.
 
- Full schema documentation (table descriptions, columns, relationships): go to (docs/schema.md)
+ Full schema documentation (table descriptions, columns, relationships):  [docs/schema.md](docs/schema.md)
 
 **Key relationships:**
 - One customer → many orders
