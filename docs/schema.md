@@ -10,7 +10,7 @@ One row represents one customer registered in the system.
 
 | Column | Description |
 |---|---|
-| `customer_id` | ID of the customer (Primary Key) |
+| `customer_id` | ID of the customer  |
 | `city` | City the customer belongs to |
 | `signup_date` | Date the customer signed up in the system |
 
@@ -24,7 +24,7 @@ One row represents one restaurant registered in the system.
 
 | Column | Description |
 |---|---|
-| `restaurant_id` | ID of the restaurant (Primary Key) |
+| `restaurant_id` | ID of the restaurant  |
 | `cuisine` | Type of cuisine the restaurant offers |
 | `city` | Location of the restaurant |
 | `rating` | Rating of the restaurant (range: 3.0–5.0) |
@@ -39,7 +39,7 @@ One row represents one item offered by a restaurant.
 
 | Column | Description |
 |---|---|
-| `item_id` | ID of the dish the restaurant offers (Primary Key) |
+| `item_id` | ID of the dish the restaurant offers |
 | `restaurant_id` | ID of the restaurant that offers the item |
 | `price` | Price of a single item |
 
@@ -53,7 +53,7 @@ One row represents one order placed in the system.
 
 | Column | Description |
 |---|---|
-| `order_id` | ID of the order (Primary Key) |
+| `order_id` | ID of the order  |
 | `customer_id` | ID of the customer who placed the order |
 | `restaurant_id` | ID of the restaurant the order was placed from |
 | `order_time` | Date and time the order was placed |
