@@ -1,7 +1,7 @@
 # Food Delivery Order Cancellation Analysis
 
 ##  Project Overview
-This project investigates cancellation patterns in a food delivery platform's order data using SQL. The goal is not just to write queries, but to think like an analyst — forming hypotheses, testing them systematically against the data, and drawing honest, evidence-based conclusions.
+This project investigates cancellation patterns in a food delivery platform's order data using SQL. The goal is answering Business Question — forming hypotheses, testing them systematically against the data, and drawing honest, evidence-based conclusions.
 
 ##  Business Question
 **Why are approximately 32% of orders being cancelled?**
